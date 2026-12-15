@@ -36,11 +36,11 @@
     {
       id: 'luma-loop',
       category: 'web-data',
-      badge: 'Kotlin Game',
+      badge: 'AI-Assisted Android Game',
       title: 'Luma Loop',
-      summary: 'An infinite line-connecting game built in Kotlin, focused on continuous loop mechanics, clean state logic, and responsive gameplay.',
-      workflow: 'Game State & Loop Mechanics (Kotlin) → Line-Connection Logic → Infinite Level Progression → Published on GitHub.',
-      tags: ['Kotlin', 'Infinite Game', 'Game Logic', 'Line Connect'],
+      summary: 'Designed and built by me with AI assistance, Luma Loop is an offline-first Android tile-rotation puzzle made with Kotlin and Jetpack Compose. Rotate glowing circuits to connect paths or switch to Break mode to disconnect them, solve Daily Zen puzzles, collect silhouettes, and enjoy pentatonic chimes and haptic feedback.',
+      workflow: 'AI-assisted concept and implementation → Kotlin and Jetpack Compose Android game → procedural Connect, Break, and Daily Zen puzzles → local progress, collectible silhouettes, pentatonic audio, and haptic feedback.',
+      tags: ['Android', 'Kotlin', 'Jetpack Compose', 'AI-Assisted', 'Tile Puzzle', 'Daily Zen'],
       primaryUrl: 'https://github.com/sangam-Prajapati/Luma-Loop',
       primaryLabel: 'GitHub Repo'
     },
